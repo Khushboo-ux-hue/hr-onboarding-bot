@@ -1,4 +1,4 @@
-# HR Onboarding Bot
+# HR Onboarding AI Bot
 
 A no-code assistant that answers new joiners' questions for a fictional company, built with Wonderchat.
 
